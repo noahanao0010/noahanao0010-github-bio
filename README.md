@@ -1,33 +1,47 @@
-# Hello, I'm Nao
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northeast To World - From Hills To Global Homes</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Inter',sans-serif;background:#F7F1DE;color:#0B3D2E}
+h1,h2,h3{font-family:'Playfair Display',serif}
+.gold{background:#C9A227;color:#0B3D2E}
+.green{background:#0B3D2E;color:#F7F1DE}
+.card{background:white;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+</style>
+</head>
+<body>
 
-Code explorer | Systems thinker | Culture meets tech | Beginner, building up
+<!-- TOP BAR -->
+<div class="green text-center text-sm py-2 px-4">Handwoven with pride • Free Shipping above ₹999 • Track Order • INR ₹ • English</div>
 
-Walking the tightrope between tradition and tech. I code like a human, build like an engineer, and think like a strategist — blending algorithms, ancient insights, and AI-enhanced workflows.
+<!-- NAV -->
+<nav class="bg-white sticky top-0 z-50 shadow flex justify-between items-center px-4 md:px-10 py-3">
+<div class="font-bold text-xl">🌿 Northeast <span style="color:#C9A227">To World</span></div>
+<div class="hidden md:flex gap-6 font-medium"><a href="#shop">Shop</a><a href="#profile">Artisans</a><a href="#story">Stories</a><a href="#dashboard">Seller</a></div>
+<div class="flex gap-2 items-center">
+<input id="search" placeholder="Search shawl, honey, bamboo..." class="border rounded-full px-4 py-2 hidden md:block w-56">
+<button onclick="toggleCart()" class="relative text-xl">🛒 <span id="cartCount" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full px-1">2</span></button>
+<button onclick="openLogin()" class="border px-4 py-2 rounded-full">Login</button>
+<button onclick="document.getElementById('shop').scrollIntoView()" class="gold px-4 py-2 rounded-full font-bold">Sell</button>
+</div>
+</nav>
 
-> “I don’t just use AI — I learn *with* it, challenge it, and sometimes, outthink it.”
-
-## 🚀 What I’m Currently Crafting
-- Java projects with clean structure and zero AI noise
-- DSA solutions that balance time, space, and sanity
-- Experiments in IoT, LLMs, crypto, game dev, and blockchain
-- Adobe Illustrator + visual storytelling
-- Merging Indian Knowledge Systems with modern tech
-
-## 🤝 My AI Philosophy
-- AI is my collaborator, not a shortcut
-- I write code even large models respect
-- I debug like a detective and refactor like a poet
-
-## 🛠️ How I Build
-- Intuitive folder structure (no “final_final_fix2.java” disasters)
-- Descriptive file names
-- Clear, human-friendly comments
-
-## 🌱 Looking for Experience
-Currently learning, building, and seeking hands-on experience. Whether it's open source or small team work — I’m ready to contribute, learn fast, and grow with the grind.
-
----
-
-### “Code with meaning.  
-Ideas with roots.  
-Execution with elegance — human or machine, the bar stays high.”
+<!-- HERO -->
+<section class="grid md:grid-cols-2 gap-6 px-4 md:px-10 py-10 items-center max-w-7xl mx-auto">
+<div>
+<p class="tracking-widest text-sm font-bold" style="color:#C9A227">ASSAM • MANIPUR • MIZORAM • NAGALAND • ARUNACHAL • TRIPURA • MEGHALAYA</p>
+<h1 class="text-5xl md:text-6xl leading-tight mt-3">From Hills<br>To <span style="color:#0E5A4A">Global</span> Homes</h1>
+<p class="mt-4 text-lg">Handwoven. Homegrown. Handmade with pride.</p>
+<p class="mt-2 font-semibold">Seller keeps 90-98% • Platform earns only 2-10%</p>
+<div class="flex gap-3 mt-6">
+<button onclick="document.getElementById('shop').scrollIntoView()" class="gold px-6 py-3 rounded-full font-bold">Shop Now →</button>
+<button onclick="document.getElementById('story').scrollIntoView()" class="border-2 px-6 py-3 rounded-full font-bold">Meet Makers</button>
+</div>
+<div class="flex gap-6 mt-8 text-center"><div><b>1,240+</b><br><small>Artisans</small></div><div><b>8,500+</b><br><small>Products</small></div><div><b>28</b><br><small>Countries</small></div></div>
+</div>
+<img src="
